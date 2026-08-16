@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saturnine — Herriman, UT</title>
+<meta name="description" content="Saturnine is a punk band out of Herriman, Utah. Loud, fast, and a little cursed. Get on the list for shows and releases.">
+
+<meta property="og:title" content="Saturnine">
+<meta property="og:description" content="Punk from Herriman, UT.">
+<meta property="og:image" content="images/hero-1800.jpg">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<a class="skip-link" href="#signup">Skip to sign up</a>
+
+<header class="hero" id="top">
+  <picture>
+    <source media="(max-width: 700px)" srcset="images/hero-900.jpg">
+    <img class="hero__img" src="images/hero-1800.jpg" alt="Saturnine guitarist mid-song, drummer behind him, playing in a Herriman warehouse.">
+  </picture>
+  <div class="hero__scrim"></div>
+
+  <div class="hero__tape hero__tape--tl">DIY OR DIE</div>
+  <div class="hero__tape hero__tape--tr">HERRIMAN, UT</div>
+
+  <div class="hero__content">
+    <p class="eyebrow">EST. HERRIMAN, UTAH</p>
+    <h1 class="wordmark">Saturnine</h1>
+    <p class="hero__tagline">Loud, fast, and a little cursed.</p>
+    <a class="btn btn--primary" href="#signup">Get the dispatch</a>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+    <span></span>
+  </a>
+</header>
+
+<main>
+
+  <section class="about" id="about">
+    <div class="about__card">
+      <p class="eyebrow eyebrow--dark">The band</p>
+      <h2 class="section-title">Named for the mood, not the mercy.</h2>
+      <p class="about__body">
+        Saturnine started in a Herriman garage because the amps were too loud for anywhere else.
+        Three chords, one bad attitude, and a drum kit that's seen better decades. We play like
+        the show's about to get shut down &mdash; because it usually almost does.
+      </p>
+      <p class="about__body">
+        No label. No manager. Just a group chat, a shared aux cord, and a Saturday afternoon
+        turned into a warehouse show every chance we get.
+      </p>
+    </div>
+    <div class="about__photo">
+      <img src="images/jump-1400.jpg" alt="Saturnine guitarist jumping mid-air during a set." loading="lazy">
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery" aria-label="Photos from Saturnine shows">
+    <p class="eyebrow eyebrow--dark gallery__label">From the last show</p>
+    <div class="gallery__grid">
+      <figure class="gallery__item gallery__item--tall">
+        <img src="images/full-band-1400.jpg" alt="Full Saturnine lineup performing, bassist in foreground." loading="lazy">
+      </figure>
+      <figure class="gallery__item">
+        <img src="images/singer-1400.jpg" alt="Saturnine vocalist and guitarist mid-set." loading="lazy">
+      </figure>
+      <figure class="gallery__item">
+        <img src="images/jump-700.jpg" alt="Guitarist airborne, drummer visible behind." loading="lazy">
+      </figure>
+    </div>
+    <p class="gallery__credit">Herriman, UT &mdash; warehouse set</p>
+  </section>
+
+  <section class="signup" id="signup">
+    <div class="flyer">
+      <div class="flyer__body">
+        <p class="eyebrow">Don't miss the next one</p>
+        <h2 class="section-title section-title--light">Join the list</h2>
+        <p class="flyer__copy">
+          Shows, releases, and the occasional 11pm announcement that we're playing tomorrow.
+          No spam. We barely email as it is.
+        </p>
+
+        <form id="signup-form" class="signup-form" novalidate>
+          <label class="visually-hidden" for="name">Name</label>
+          <input class="signup-form__input" type="text" id="name" name="name" placeholder="Name" required>
+
+          <label class="visually-hidden" for="email">Email</label>
+          <input class="signup-form__input" type="email" id="email" name="email" placeholder="Email" required>
+
+          <button class="btn btn--primary signup-form__submit" type="submit">Sign me up</button>
+        </form>
+
+        <p class="signup-form__status" id="signup-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="flyer__tabs" aria-hidden="true">
+        <span>SATURNINE</span><span>SATURNINE</span><span>SATURNINE</span>
+        <span>SATURNINE</span><span>SATURNINE</span><span>SATURNINE</span>
+        <span>SATURNINE</span><span>SATURNINE</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="wordmark wordmark--small">Saturnine</p>
+  <p class="site-footer__location">Herriman, UT</p>
+  <div class="site-footer__links">
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <span aria-hidden="true">&middot;</span>
+    <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p class="site-footer__copy">&copy; <span id="year"></span> Saturnine. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
