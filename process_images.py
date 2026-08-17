@@ -16,6 +16,13 @@ SOURCES = [
     ("IMG_7196.jpg", "jump"),       # guitarist mid-air jump, high energy
     ("IMG_7234.jpg", "full-band"),  # wide shot, full band + crowd
     ("IMG_7205.jpg", "singer"),     # vocalist + guitarist wide shot
+    ("43A482BA-8137-46D0-9F2D-3BBED2C487C7.jpeg", "bassist-solo"),
+    ("F0918304-CB81-40C9-9363-E8D39218ECCF.jpeg", "mohawk-mic"),
+    ("6ED1219E-37F2-4E3B-9474-21F8349499B8.jpeg", "duo-bass-purple"),
+    ("DD000ACA-F3AC-4E56-8026-11039E607709.jpeg", "drummer-cymbals"),
+    ("3A2334F7-7367-43FE-B349-D1E1437B9F6D.jpeg", "duo-smile"),
+    ("1219CE6A-E87B-4D96-B206-9405934F4B48.jpeg", "crowd"),
+    ("4AB1F107-6E85-42FE-B47A-88EFC5F38080.jpeg", "pantera-singer"),
 ]
 
 # width, quality per usage
@@ -24,6 +31,13 @@ SIZES = {
     "jump": [(1400, 78), (700, 72)],
     "full-band": [(1400, 78), (700, 72)],
     "singer": [(1400, 78), (700, 72)],
+    "bassist-solo": [(700, 76)],
+    "mohawk-mic": [(900, 76)],
+    "duo-bass-purple": [(900, 76)],
+    "drummer-cymbals": [(900, 76)],
+    "duo-smile": [(900, 76)],
+    "crowd": [(900, 76)],
+    "pantera-singer": [(700, 76)],
 }
 
 os.makedirs(OUT_DIR, exist_ok=True)

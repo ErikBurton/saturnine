@@ -12,7 +12,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 // 2. Scroll reveal
 const revealTargets = document.querySelectorAll(
-  ".about__card, .about__photo, .gallery__item, .flyer"
+  ".about__card, .about__photo, .lineup__list, .gallery__item, .flyer"
 );
 revealTargets.forEach((el) => el.classList.add("reveal"));
 
