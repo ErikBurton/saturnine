@@ -294,7 +294,7 @@ a { color: inherit; }
 .lineup {
   background: var(--paper);
   color: var(--ink);
-  padding: 1rem 2rem 4.5rem;
+  padding: 4rem 2rem 4.5rem;
 }
 
 .lineup__label {
