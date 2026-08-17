@@ -7,6 +7,12 @@ loads fast on mobile. Run with: python3 process_images.py
 from PIL import Image, ImageOps
 import os
 
+try:
+    import pillow_heif
+    pillow_heif.register_heif_opener()
+except ImportError:
+    pass
+
 SRC_DIR = "/mnt/user-data/uploads"
 OUT_DIR = "/home/claude/saturnine-website/images"
 
@@ -23,6 +29,7 @@ SOURCES = [
     ("3A2334F7-7367-43FE-B349-D1E1437B9F6D.jpeg", "duo-smile"),
     ("1219CE6A-E87B-4D96-B206-9405934F4B48.jpeg", "crowd"),
     ("4AB1F107-6E85-42FE-B47A-88EFC5F38080.jpeg", "pantera-singer"),
+    ("E412A46F-B1C2-4A3E-A217-9F1111AA86B9.heic", "band-group"),  # full band, arms around each other
 ]
 
 # width, quality per usage
@@ -38,6 +45,7 @@ SIZES = {
     "duo-smile": [(900, 76)],
     "crowd": [(900, 76)],
     "pantera-singer": [(700, 76)],
+    "band-group": [(1200, 78), (700, 72)],
 }
 
 os.makedirs(OUT_DIR, exist_ok=True)
